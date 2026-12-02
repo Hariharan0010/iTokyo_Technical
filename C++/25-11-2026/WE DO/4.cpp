@@ -40,5 +40,10 @@ class AssessmentReport:public Student{
 int main(){
     int mark1,mark2,Roll;
     string name;
-    cout<<"Enter the ne"
+    cout<<"Enter the name: ";getline(cin,name);
+    cout<<"Enter the roll: ";cin>>Roll;
+    cout<<"Enter theory marks: ";cin>>mark1;
+    cout<<"Enter lab marks: ";cin>>mark2;
+    AssessmentReport a(name,Roll,mark1,mark2);
+    a.dispaly();
 } 
