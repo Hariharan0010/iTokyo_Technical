@@ -1,3 +1,17 @@
+
+''' This is the solution for the GAME - WE Do - 01 
+
+
+This program displays Game Title, Slogan,the First palyer, player_die_vlaue, 
+                                             Coumpert Roll,Second player name and 
+                                             The Match up
+
+This program also reads the First palyer and second player name , player_die_vlaue,
+                             Computer die vlaue, Player position and Computer position
+'''
+
+
+#Program Begins
 print("Sankes and Ladders")
 print("Two players race to square 100")
 first_player_name = input("Enter the First Player: ")
@@ -18,3 +32,4 @@ print("Computer roll: ",int(computer_die_value))
 print("")
 #print("MAtchup:",first_player_name,"vs",second_player_name)
 print(f'Matchup: {first_player_name} vs {second_player_name}')
+#Program ends
