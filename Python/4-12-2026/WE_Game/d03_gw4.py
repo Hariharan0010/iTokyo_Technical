@@ -46,7 +46,7 @@ if(player_role==1):
 print("Position: ",first_player_name,player_position,",",second_player_name,computer_position)
 print("")
 coumputer_role = int(input(f"Enter {second_player_name}'s die [1-6]: "))
-print(first_player_name," enters:",player_die_value,"→",player_role)
+print(first_player_name," enters:",player_die_value," → ",player_role)
 
 if(coumputer_role==1):
     computer_position+=1
@@ -55,7 +55,7 @@ print("Position: ",first_player_name,player_position,",",second_player_name,comp
 print("")
 player_role = int(input(f"Enter {first_player_name}'s die [1-6]: "))
 
-print(f'{first_player_name} moves:{player_position}→{player_position+player_role}')
+print(f'{first_player_name} moves:{player_position} → {player_position+player_role}')
 player_position+=player_role
 print("")
 coumputer_role = int(input(f"Enter {second_player_name}'s die [1-6]: "))
