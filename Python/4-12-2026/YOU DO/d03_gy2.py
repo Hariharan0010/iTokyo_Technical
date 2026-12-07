@@ -94,16 +94,21 @@ player_position+=player_role
 print(f'{first_player_name} moves: {temp} → {player_position}')
 print(f'Positions: {first_player_name} {player_position}, {second_player_name} {computer_position}')
 
+computer_role=int(input(f'\nEnter {second_player_name}\'s die[1-6]: '))
+temp=computer_position
+computer_position+=computer_role
+print(f'{second_player_name} moves: {temp} → {computer_position}')
+print(f'Positions: {first_player_name} {player_position}, {second_player_name} {computer_position}')
 
-print(f'\nFinish-rule check')
-player_position_atEnd=94
-computer_position_atEnd=98
-computer_role = int(input(f"Enter {second_player_name}'s die [1-6]: "))
-if((computer_position_atEnd+computer_role)<=100):
-    computer_position_atEnd+=computer_role
-    print(f'{second_player_name} at {computer_position_atEnd}: overshoot')
-else:
-    print(f'{second_player_name} at {computer_position_atEnd}: overshoot')
-print(f'Positions: {first_player_name} {player_position_atEnd}, {second_player_name} {computer_position_atEnd}')
+# print(f'\nFinish-rule check')
+# player_position_atEnd=94
+# computer_position_atEnd=98
+# computer_role = int(input(f"Enter {second_player_name}'s die [1-6]: "))
+# if((computer_position_atEnd+computer_role)<=100):
+#     computer_position_atEnd+=computer_role
+#     print(f'{second_player_name} at {computer_position_atEnd}: overshoot')
+# else:
+#     print(f'{second_player_name} at {computer_position_atEnd}: overshoot')
+# print(f'Positions: {first_player_name} {player_position_atEnd}, {second_player_name} {computer_position_atEnd}')
 
 #Program Ends
