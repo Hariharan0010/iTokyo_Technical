@@ -4,7 +4,7 @@ length  = int(input("Enter the length: "))
 if(length>=3 and length<=15 and length%2!=0):
     for i in range(0,length):
         for j in range(0,length):
-            if((i == j) or ( j == (length-1)-i): 0
+            if((i == j) or ( j == (length-1)-i)): 
                 print("*",end=" ")
             else:
                 print(".",end=" ")
