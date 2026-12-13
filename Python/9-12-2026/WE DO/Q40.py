@@ -18,9 +18,7 @@ while(True):
                 player1_position=player1_position
                 print("\nPlayer 1's Current Position : ",player1_position,end='\n\n')
     else:
-         print("\nPlease enter only the Die value of Role between 1 to 6.\n")
-         
-    
+         print("\nPlease enter only the Die value of Role between 1 to 6.\n")       
     player2_role=int(input("Player 2 // Enter the Role [1-6]: "))
     if(player2_role>0 and player2_role<=6):
         if(player2_position==0 and player2_role!=1):
