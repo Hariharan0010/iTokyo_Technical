@@ -1,0 +1,36 @@
+Get-ChildItem -Directory | ForEach-Object {
+    $dateFolder = $_
+    $weDo = 0
+    $youDo = 0
+    $weGame = 0
+    $youGame = 0
+
+    Get-ChildItem -Path $dateFolder.FullName -Directory | ForEach-Object {
+        $sub = $_
+        $cleanName = $sub.Name -replace '[_ ]', ''
+        $count = (Get-ChildItem -Path $sub.FullName -Filter "*.py" -File).Count
+
+        if ($cleanName -ieq "wedo") {
+            $weDo += $count
+        }
+        elseif ($cleanName -ieq "wegame" -or $cleanName -ieq "wedogame") {
+            $weGame += $count
+            $weDo += $count
+        }
+        elseif ($cleanName -ieq "youdo") {
+            $youDo += $count
+        }
+        elseif ($cleanName -ieq "yougame" -or $cleanName -ieq "youdogame") {
+            $youGame += $count
+            $youDo += $count
+        }
+    }
+
+    [PSCustomObject]@{
+        Date     = $dateFolder.Name
+        We_Do    = $weDo
+        You_Do   = $youDo
+        We_Game  = $weGame
+        You_Game = $youGame
+    }
+} | Export-Csv -Path "py_file_counts.csv" -NoTypeInformation
